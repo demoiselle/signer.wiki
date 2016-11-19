@@ -1,4 +1,3 @@
-Links relacionados com o assunto: Assinatura Digital.
 
 [Curso de Direito da Certificação Digital](http://iti.gov.br/component/content/article?id=5208)
 
