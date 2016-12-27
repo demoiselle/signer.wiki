@@ -6,3 +6,6 @@
 [ITI - Artefatos de Assinatura Digital - LPAs](http://iti.gov.br/icp-brasil/certificados/190-repositorio/artefatos-de-assinatura-digital/4725-lpa)
 
 [ITI - Arquivo com as Autoridades Certificadoras](http://acraiz.icpbrasil.gov.br/credenciadas/CertificadosAC-ICP-Brasil/ACcompactado.zip)
+
+Assinatura PDF:
+https://acrobatusers.com/tutorials/understanding-pdf-compatibility-levels
