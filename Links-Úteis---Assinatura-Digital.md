@@ -9,3 +9,4 @@
 
 Assinatura PDF:
 https://acrobatusers.com/tutorials/understanding-pdf-compatibility-levels
+http://blogs.datalogics.com/2012/09/19/pades-and-pdf-java-toolkit-part-1-intro-to-pades/
