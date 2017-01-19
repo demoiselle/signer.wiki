@@ -7,6 +7,8 @@
 
 [ITI - Arquivo com as Autoridades Certificadoras](http://acraiz.icpbrasil.gov.br/credenciadas/CertificadosAC-ICP-Brasil/ACcompactado.zip)
 
+[Java Applet e JNLP](https://docs.oracle.com/javase/tutorial/deployment/deploymentInDepth/embeddingJNLPFileInWebPage.html)
+
 Assinatura PDF:
 https://acrobatusers.com/tutorials/understanding-pdf-compatibility-levels
 http://blogs.datalogics.com/2012/09/19/pades-and-pdf-java-toolkit-part-1-intro-to-pades/
