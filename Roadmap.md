@@ -12,6 +12,8 @@
 * ~~Manipulação de Certificados ICAP (X509)~~
 * ~~Utilitários de Criptografia~~
 * Carimbo de tempo (Infraestrutura/Relacionamento)
+* Contra assinatura
+* Múltiplas Assinaturas
 
 # Atividades Importantes
 
