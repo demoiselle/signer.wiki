@@ -9,7 +9,7 @@
 
 * Firefox
 * Chrome
-* Safari (Não é suportado)
+* Safari
 
 # Java
 
