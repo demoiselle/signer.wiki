@@ -1,10 +1,12 @@
  | CAdES | XAdES | PAdES
 ------------ | ------------- | ------------- | -------------
 RB | Sim | Não | Não
-RT | Sim | Não | Não
+RT | Sim* | Não | Não
 RV | Sim | Não | Não
 RC | Sim | Não | Não
 RA | Sim | Não | Não
+
+* (*) Ainda em fase de testes, e necessidade de um servidor visível na internet para validação do carimbo.
 
 ## Tipos
 
