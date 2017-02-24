@@ -7,9 +7,9 @@
 
 # Navegadores
 
-* Firefox
-* Chrome
-* Safari
+* Firefox (Versão XX ou superior)
+* Chrome (Versão XX ou superior)
+* Safari (Versão XX ou superior)
 
 # Java
 
