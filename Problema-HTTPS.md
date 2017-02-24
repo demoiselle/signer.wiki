@@ -10,8 +10,9 @@ Quando o componente Desktop for acessado pelo sistema Web rodando em uma conexã
 
 ### Utilizar o certificado do Token
 * Levantar o servidor WebSocket com o certificado do usuário
-**Problema**
-Não conseguimos fazer o cert do usuário ser usado no SSL.
+
+#### Problema
+* Não conseguimos fazer o cert do usuário ser usado no SSL.
 
 ## Gerar uma autoridade certificadora POR CLIENTE (COMPUTADOR)
 
