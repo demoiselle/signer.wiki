@@ -16,7 +16,7 @@ RA | Não | Não | Não
 
 ## Perfil AD (Assinatura Digital)
 
-> É importante entender que a cada nível (RB > RT > RV > RC > RA) existe uma dependencia de implementação do nível anterior, por exemplo, para utilizar a RV é necessŕio que a RT e RB já estejam implementadas para o tipo de assinatura (CAdES, XAdES ou PAdES)
+> É importante entender que em muitos casos a cada nível (RB > RT > RV > RC > RA) existe uma dependencia de implementação do nível anterior, por exemplo, para utilizar a RV é necessŕio que a RT e RB já estejam implementadas para o tipo de assinatura (CAdES, XAdES ou PAdES)
 
 * RB - ASSINATURA DIGITAL COM **REFERENCIA BÁSICA** NO FORMATO CMS
 
