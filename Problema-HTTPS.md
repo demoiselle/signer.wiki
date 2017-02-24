@@ -10,3 +10,9 @@ Quando o componente Desktop for acessado pelo sistema Web rodando em uma conexã
 
 ### Utilizar o certificado do Token
 * Levantar o servidor WebSocket com o certificado do usuário
+
+
+## Gerar uma autoridade certificadora POR CLIENTE (COMPUTADOR)
+
+* Gera a autoridade (A principio deverá ser instalado manualmente no navegador do usuário)
+* Gera o certificado para o SSL
