@@ -69,9 +69,9 @@ certificados tenha sido colocado antes desse comprometimento).
 
 ## Siglas
 
-* LCR - Lista de Certificados Revogados
-* AC - Autoridade Certificadora
-* CMS - Cryptgraphic Message Syntax
-* OCSP - Online Certificate Status Protocol
-* PA - Política de Assinatura
-* AD - Assinatura Digital
+* **LCR** - Lista de Certificados Revogados
+* **AC** - Autoridade Certificadora
+* **CMS** - Cryptgraphic Message Syntax
+* **OCSP** - Online Certificate Status Protocol
+* **PA** - Política de Assinatura
+* **AD** - Assinatura Digital
