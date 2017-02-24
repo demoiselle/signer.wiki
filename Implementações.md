@@ -1,10 +1,10 @@
  | CAdES | XAdES | PAdES
 ------------ | ------------- | ------------- | -------------
-RB - REFERENCIA BÁSICA | Sim | Não | Não
-RT - REFERENCIA DO TEMPO | Sim* | Não | Não
-RV - REFERENCIAS PARA VALIDAÇÃO | Não | Não | Não
-RC - REFERENCIAS COMPLETAS | Não | Não | Não
-RA - REFERENCIAS PARA ARQUIVAMENTO | Não | Não | Não
+**RB** - REFERENCIA BÁSICA | Sim | Não | Não
+**RT** - REFERENCIA DO TEMPO | Sim* | Não | Não
+**RV** - REFERENCIAS PARA VALIDAÇÃO | Não | Não | Não
+**RC** - REFERENCIAS COMPLETAS | Não | Não | Não
+**RA** - REFERENCIAS PARA ARQUIVAMENTO | Não | Não | Não
 
 * (*) Ainda em fase de testes, e necessidade de um servidor visível na internet para validação do carimbo.
 
