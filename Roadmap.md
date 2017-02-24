@@ -1,14 +1,14 @@
 # Atividades
 
-* Pegar as implementações da 1.2.0 para a 3.0.0
- * CAManager
- * Providers (Home, ITI e Serpro)
+* ~~Pegar as implementações da 1.2.0 para a 3.0.0~~
+ * ~~CAManager~~
+ * ~~Providers (Home, ITI e Serpro)~~
 * Implementação de politicas
-* Automação da leitura das politicas
+* ~~Automação da leitura das politicas~~
 * Pegar o caminho do P7b (arquivo que contém a cadeia) do certificado
-* Desenvolvimento do Desktop (WebSocket)
-* Validação Assinatura
-* Criação da Assinatura
+* ~~Desenvolvimento do Desktop (WebSocket)~~
+* ~~Validação Assinatura~~
+* ~~Criação da Assinatura~~
 * ~~Manipulação de Certificados ICAP (X509)~~
 * ~~Utilitários de Criptografia~~
 * Carimbo de tempo (Infraestrutura/Relacionamento)
