@@ -14,35 +14,3 @@ Para cada uma das buscas o componente tenta montar a cadeia e primeiro compara o
 2. ICPBrasilOnLineProviderCA
  1. Busca o ZIP **ACcompactado.zip** no home do usuário (/HOME/.java/assinador)
 3. ICPBrasilOnLineITIProviderCA
-
-## Melhorias Futuras
-
-* Buscar nos paths que normalmente estão instalados os Navegadores Firefox na máquina do usuário.
-
-## Referências
-
-* Estudar a classe CRLRepositoryFactory
- * CRL: é a blacklist de certificados
-
-## Timeouts
-
-* Quais são os valores de **timeout** para conectar e baixar?
- * Sugestão: 2 segundos para conectar e 10 para baixar
-* Problema com timeout em implementações diferentes 
- * Some non-standard implmentation of this method may ignore the specified timeout. To see the connect timeout set, please call getConnectTimeout()
-
-## Bibliotecas
-
-* Considerar usar Apache HTTP Cliente Conection
-
-## Local de Armazenamento
-
-* Conferir o local do home do usuário em cada SO
-
-## Requisitos
-
-* JVM 1.7 ou superior
-
-## Revisão de Código
-
-* Configuration -> linha 85 (path no windows?)
