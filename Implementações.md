@@ -32,8 +32,36 @@ probante diminuída, no caso de comprometimento da chave da AC que emitiu qualqu
 certificados da cadeia de certificação. Segundo esta PA, é permitido o emprego de múltiplas assinaturas.
 
 * RV - ASSINATURA DIGITAL COM **REFERENCIAS PARA VALIDAÇÃO** NO FORMATO CMS
+
+Este tipo de assinatura inclui, no seu próprio corpo, referências sobre os certificados que
+compõem a cadeia de certificação e sobre as informações de revogação do certificado digital do
+signatário. Um carimbo do tempo provê a ligação entre essas informações e o conteúdo assinado.
+Ele deve ser usado em aplicações onde se necessita verificar a assinatura a qualquer momento e
+onde os dados necessários para isso (que estão referenciados no corpo da assinatura), estejam
+disponíveis para recuperação. Além de oferecer segurança quanto à irretratabilidade, ele permite que se verifique a validade da assinatura digital mesmo que ocorra comprometimento da chave privada da AC que emitiu o
+certificado do signatário, desde que o carimbo do tempo sobre as referências tenha sido colocado
+antes desse comprometimento. Segundo esta PA, é permitido o emprego de múltiplas assinaturas.
+
 * RC - ASSINATURA DIGITAL COM **REFERENCIAS COMPLETAS** NO FORMATO CMS
+
+Este tipo de assinatura inclui, no seu próprio corpo, além das referências, os certificados que
+compõem a cadeia de certificação e as informações de revogação do certificado digital do
+signatário. Ele demanda uma maior capacidade de armazenamento. Ele deve ser usado em situações onde é necessária a verificação completa da validade da assinatura digital a qualquer momento, pois os dados necessários estão autocontidos na assinatura. Além de oferecer segurança quanto à irretratabilidade, ele permite que se verifique a validade da assinatura digital mesmo que ocorra comprometimento da chave privada da AC que emitiu o certificado do signatário, desde que o carimbo do tempo sobre as referências/valores dos
+certificados tenha sido colocado antes desse comprometimento. Segundo esta PA, é permitido o emprego de múltiplas assinaturas.
+
 * RA - ASSINATURA DIGITAL COM **REFERENCIAS PARA ARQUIVAMENTO** NO FORMATO CMS
+
+Este tipo de assinatura é adequado para aplicações que necessitam realizar o arquivamento do
+conteúdo digital assinado por longos períodos, sabendo-se que podem surgir fraquezas,
+vulnerabilidades ou exposição a fragilidades dos algoritmos, funções e chaves criptográficas
+utilizadas no processo de geração de assinatura digital.
+Ele provê proteção contra fraqueza dos algoritmos, funções e tamanho de chaves criptográficas,
+desde que o carimbo do tempo de arquivamento seja realizado tempestivamente e utilize
+algoritmos, funções e tamanhos de chave considerados seguros no momento de sua geração.
+Além disso, oferece segurança quanto à irretratabilidade, e permite que se verifique a validade da
+assinatura digital mesmo que ocorra comprometimento da chave privada da AC que emitiu o
+certificado do signatário (desde que o carimbo do tempo sobre as referências/valores dos
+certificados tenha sido colocado antes desse comprometimento).
 
 ## Siglas
 
