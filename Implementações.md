@@ -12,7 +12,7 @@ RA | Sim | Não | Não
 * XAdES - XML Advanced Electronic Signatures
 * PAdES - PDF Advanced Electronic Signatures
 
-## Perfil AD
+## Perfil AD (Assinatura Digita)
 
 * RB - ASSINATURA DIGITAL COM **REFERENCIA BÁSICA** NO FORMATO CMS
 
