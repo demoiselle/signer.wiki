@@ -2,9 +2,9 @@
 ------------ | ------------- | ------------- | -------------
 RB | Sim | Não | Não
 RT | Sim* | Não | Não
-RV | Sim | Não | Não
-RC | Sim | Não | Não
-RA | Sim | Não | Não
+RV | Não | Não | Não
+RC | Não | Não | Não
+RA | Não | Não | Não
 
 * (*) Ainda em fase de testes, e necessidade de um servidor visível na internet para validação do carimbo.
 
