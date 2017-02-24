@@ -12,7 +12,7 @@ RA | Sim | Não | Não
 * XAdES - XML Advanced Electronic Signatures
 * PAdES - PDF Advanced Electronic Signatures
 
-## Perfil AD (Assinatura Digita)
+## Perfil AD (Assinatura Digital)
 
 * RB - ASSINATURA DIGITAL COM **REFERENCIA BÁSICA** NO FORMATO CMS
 
@@ -70,4 +70,4 @@ certificados tenha sido colocado antes desse comprometimento).
 * CMS - Cryptgraphic Message Syntax
 * OCSP - Online Certificate Status Protocol
 * PA - Política de Assinatura
-* AD?
+* AD - Assinatura Digital
