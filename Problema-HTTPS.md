@@ -18,3 +18,6 @@ Quando o componente Desktop for acessado pelo sistema Web rodando em uma conexã
 
 * Gera a autoridade (A principio deverá ser instalado manualmente no navegador do usuário)
 * Gera o certificado para o SSL
+
+## Links uteis sobre o assunto
+* https://github.com/letsencrypt/boulder/issues/137#issuecomment-112236543
