@@ -11,6 +11,10 @@ Quando o componente Desktop for acessado pelo sistema Web rodando em uma conexã
 ### Utilizar o certificado do Token
 * Levantar o servidor WebSocket com o certificado do usuário
 
+### Implementar WebExtension
+* Implementar a leitura e escrita de 'stdio' e 'stdout' como WebSocket faz atualmente
+* Registrar um Add-On nos browsers
+
 #### Problema
 * Não conseguimos fazer o cert do usuário ser usado no SSL.
 
@@ -23,3 +27,4 @@ Quando o componente Desktop for acessado pelo sistema Web rodando em uma conexã
 * https://github.com/letsencrypt/boulder/issues/137#issuecomment-112236543
 * http://stackoverflow.com/questions/6793174/third-party-signed-ssl-certificate-for-localhost-127-0-0-1
 * https://bugzilla.mozilla.org/show_bug.cgi?id=917829
+* https://blog.goranrakic.com/2016/12/citanje-licne-karte-bez-java-apleta.html
