@@ -22,3 +22,4 @@ Quando o componente Desktop for acessado pelo sistema Web rodando em uma conexã
 ## Links uteis sobre o assunto
 * https://github.com/letsencrypt/boulder/issues/137#issuecomment-112236543
 * http://stackoverflow.com/questions/6793174/third-party-signed-ssl-certificate-for-localhost-127-0-0-1
+* https://bugzilla.mozilla.org/show_bug.cgi?id=917829
