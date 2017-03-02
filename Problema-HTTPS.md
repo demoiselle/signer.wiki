@@ -17,11 +17,13 @@ Quando o componente Desktop for acessado pelo sistema Web rodando em uma conexã
 ### Implementar WebExtension
 * Implementar a leitura e escrita de 'stdio' e 'stdout' como WebSocket faz atualmente
 * Registrar um Add-On nos browsers
+
 #### Página dos principais browsers suportados
 * Chrome - https://developer.chrome.com/extensions/messaging#native-messaging
 * Mozilla Firefox - https://developer.mozilla.org/en-US/Add-ons/WebExtensions/Native_messaging
 * MS Edge - https://docs.microsoft.com/en-us/microsoft-edge/extensions/api-support/extension-api-roadmap
 * MacOS Safari - spec própria - https://developer.apple.com/library/content/documentation/Tools/Conceptual/SafariExtensionGuide/CommunicatingwithyourOSXApplication/CommunicatingwithyourOSXApplication.html
+
 #### Projetos que já usam
 * https://blog.goranrakic.com/2016/12/citanje-licne-karte-bez-java-apleta.html
 * https://github.com/ulymarins/chrome-native-messaging-java
