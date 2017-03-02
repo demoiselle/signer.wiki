@@ -18,6 +18,7 @@ Quando o componente Desktop for acessado pelo sistema Web rodando em uma conexã
 * Implementar a leitura e escrita de 'stdio' e 'stdout' como WebSocket faz atualmente
 * Registrar um Add-On nos browsers
 * https://blog.goranrakic.com/2016/12/citanje-licne-karte-bez-java-apleta.html
+* https://github.com/ulymarins/chrome-native-messaging-java
 
 
 ## Gerar uma autoridade certificadora POR CLIENTE (COMPUTADOR)
