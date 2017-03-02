@@ -21,7 +21,7 @@ Quando o componente Desktop for acessado pelo sistema Web rodando em uma conexã
 * Chrome - https://developer.chrome.com/extensions/messaging#native-messaging
 * Mozilla Firefox - https://developer.mozilla.org/en-US/Add-ons/WebExtensions/Native_messaging
 * MS Edge - https://docs.microsoft.com/en-us/microsoft-edge/extensions/api-support/extension-api-roadmap
-* MacOS Safari - spec própria - https://developer.apple.com/library/content/documentation/Tools/Conceptual/SafariExtensionGuide/CommunicatingwithyourOSXApplication/CommunicatingwithyourOSXApplication.html#//apple_ref/doc/uid/TP40009977-CH23
+* MacOS Safari - spec própria - https://developer.apple.com/library/content/documentation/Tools/Conceptual/SafariExtensionGuide/CommunicatingwithyourOSXApplication/CommunicatingwithyourOSXApplication.html
 #### Projetos que já usam
 * https://blog.goranrakic.com/2016/12/citanje-licne-karte-bez-java-apleta.html
 * https://github.com/ulymarins/chrome-native-messaging-java
