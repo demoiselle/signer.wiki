@@ -1,18 +1,18 @@
 | Seq | Componente |
 | --------- | ------------------ | 
-| 1 | App |   
+| 1 | **App** |   
 |   | Aplicação que utilizará o Signer e deve utilizar a Lib Web Extension para assinar |
-| 2 | Lib Web Extension |  
+| 2 | **Lib Web Extension** |  
 |   | Biblioteca criada para facilitar a troca de mensagens entre o App e a Extensão |
-| 3 | Web Extensions |  
+| 3 | **Web Extensions** |  
 |   | Extensão criada para comunicação WebSocket sem SSL quando o sistema roda em HTTPS |
-| 4 | Lib Desktop Client | 
+| 4 | **Lib Desktop Client** | 
 |   | Biclioteca para facilitar a comunicação com o WebSocket do Desktop |
-| 5 | Desktop Signer |  
+| 5 | **Desktop Signer** |  
 |   | Aplicação Desktop para comunicação com o Driver do Token | 
-| 6 | Driver | - | 
+| 6 | **Driver** | - | 
 |   | Software utilizador para acessar o token fisico
-| 7 | Token |  - | 
+| 7 | **Token** |  - | 
 |   | Token fisico do usuário que contém a chave privada
 
 > *sendMessage(): colocar documentação JS
