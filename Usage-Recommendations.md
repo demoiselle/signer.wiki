@@ -10,3 +10,5 @@
 | Windows | All | Internet Explorer  | >= 10 | Web Extension |
 | Mac | All | Safari  | Not Supported | Applet |
 | Mac | All | Safari  | Not Supported | Web Extension |
+| Windows/Linux/Mac | All | Opera  | Not Supported | Applet |
+| Windows/Linux/Mac | All | Opera  | Not Supported | Web Extension |
