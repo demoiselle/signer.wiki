@@ -1,1 +1,2 @@
-https://docs.microsoft.com/en-us/microsoft-edge/extensions/guides/packaging/creating-and-testing-extension-packages#testing-an-appx-package
+* https://docs.microsoft.com/en-us/microsoft-edge/extensions/guides/packaging/creating-and-testing-extension-packages#testing-an-appx-package
+* https://developer.microsoft.com/en-us/microsoft-edge/tools/vms/
