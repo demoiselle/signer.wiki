@@ -1,10 +1,10 @@
 | OS | Browser | OS Version | Approach |
 | --- | --- | --- | --- | 
-| Windows/Linux/Mac | Firefox  | < 45 | Applet |
-| Windows/Linux/Mac | Firefox  | >= 45 | Web Extension |
-| Windows/Linux/Mac | Chrome  | ? | Applet |
-| Windows/Linux/Mac | Chrome  | >= 50 | Web Extension |
-| Windows | EDGE  | ? | Applet |
+| Windows/Linux/Mac | Firefox  | < 52 | Applet |
+| Windows/Linux/Mac | Firefox  | >= 52 | Web Extension |
+| Windows/Linux/Mac | Chrome  | < 30 | Applet |
+| Windows/Linux/Mac | Chrome  | >= 30 | Web Extension |
+| Windows | EDGE  | Not Supported | Applet |
 | Windows | EDGE  | All | Web Extension |
 | Windows | Internet Explorer  | < 10 | Applet |
 | Windows | Internet Explorer  | >= 10 | Web Extension |
