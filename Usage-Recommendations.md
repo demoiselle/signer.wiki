@@ -1,4 +1,4 @@
-| OS | Browser | OS Version | Approach |
+| OS | Browser | Browser Version | Approach |
 | --- | --- | --- | --- | 
 | Windows/Linux/Mac | Firefox  | < 52 | Applet |
 | Windows/Linux/Mac | Firefox  | >= 52 | Web Extension |
