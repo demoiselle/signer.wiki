@@ -1,4 +1,4 @@
-1. Appleto
+1. Applet
 2. JNLP
 3. WebSocket (Http)
 4. WebSocket (Https)
