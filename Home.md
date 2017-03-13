@@ -4,3 +4,4 @@
 * [Problema com HTTPS](/demoiselle/signer/wiki/Problema-HTTPS)
 * [Arquitetura da Solução (Agent)](/demoiselle/signer/wiki/Arquitetura-da-Solução-(Agent))
 * [Usage Recommendations](/demoiselle/signer/wiki/Usage-Recommendations)
+* [Histórico](/demoiselle/signer/wiki/Histórico)
