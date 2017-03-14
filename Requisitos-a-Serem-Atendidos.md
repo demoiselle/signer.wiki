@@ -10,4 +10,4 @@ A **Applet Java** possuía as seguinte características:
 > Lembrando que atualmente é uma solução que esta descontinuada e os navegadores mais novos não suportam mais a tecnologia.
 
 
-    O **Assinador SERPRO** (http://www.serpro.gov.br/assinador-digital) possui a funcionalidade de contra-assinatura. Para a migração dessa aplicação, a nova solução deve atender aos requisitos de contra-assinatura.
+ O **Assinador SERPRO** (http://www.serpro.gov.br/assinador-digital) possui a funcionalidade de contra-assinatura. Para a migração dessa aplicação, a nova solução deve atender aos requisitos de contra-assinatura.
