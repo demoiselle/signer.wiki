@@ -1,4 +1,4 @@
-| CAdES | XAdES | PAdES |
+| | CAdES | XAdES | PAdES |
 | ------------ | ------------- | ------------- | ------------- |
 | **RB** - REFERENCIA BÁSICA | Sim | Não | Não |
 | **RT** - REFERENCIA DO TEMPO | Sim* | Não | Não |
